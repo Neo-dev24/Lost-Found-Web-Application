@@ -1,0 +1,43 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 07 Nov 2026, 01:15:39
+    Author     : siyan
+*/
+
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; background: #f2f5fa; color: #222; }
+nav { background: #1f3b73; padding: 12px 24px; display: flex; flex-wrap: wrap; gap: 18px; align-items: center; }
+nav a { color: #fff; text-decoration: none; font-weight: bold; }
+nav a:hover { text-decoration: underline; }
+nav .spacer { flex: 1; }
+.container { max-width: 1100px; margin: 24px auto; padding: 0 16px; }
+.card { background: #fff; border-radius: 8px; padding: 24px; box-shadow: 0 2px 6px rgba(0,0,0,.12); }
+.auth { max-width: 420px; margin: 60px auto; }
+h2 { color: #1f3b73; margin-top: 0; }
+label { display: block; margin: 12px 0 4px; font-weight: bold; }
+input, select, textarea { width: 100%; padding: 9px; border: 1px solid #b8c2d6; border-radius: 4px; font-size: 14px; }
+.btn { display: inline-block; background: #1f3b73; color: #fff; border: 0; padding: 9px 16px; border-radius: 4px; cursor: pointer; text-decoration: none; font-size: 14px; margin-top: 14px; }
+.btn:hover { background: #2c52a0; }
+.btn.small { padding: 5px 10px; margin: 0; }
+.btn.green { background: #2e7d32; }
+.btn.red { background: #c62828; }
+.msg { padding: 10px 14px; border-radius: 4px; margin-bottom: 12px; }
+.msg.error { background: #fdecea; color: #b71c1c; }
+.msg.success { background: #e8f5e9; color: #1b5e20; }
+.stats { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px; }
+.stat { flex: 1; min-width: 180px; background: #eaf0fb; border-radius: 8px; padding: 18px; text-align: center; }
+.stat .num { font-size: 36px; font-weight: bold; color: #1f3b73; }
+table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 14px; }
+th, td { padding: 8px; border-bottom: 1px solid #dde3ee; text-align: left; vertical-align: top; }
+th { background: #1f3b73; color: #fff; }
+.table-wrap { overflow-x: auto; }
+.search { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
+.search div { flex: 1; min-width: 160px; }
+.inline { display: inline; }
+.badge { padding: 2px 8px; border-radius: 10px; font-size: 12px; color: #fff; }
+.badge.Unclaimed { background: #ef6c00; }
+.badge.Claimed { background: #2e7d32; }
+@media (max-width: 600px) { nav { gap: 10px; } .container { margin: 12px auto; } }
